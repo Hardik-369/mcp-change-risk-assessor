@@ -1,0 +1,45 @@
+{
+  "name": "mcp-change-risk-assessor",
+  "version": "1.0.0",
+  "description": "Ultra-low token MCP server for autonomous code change risk assessment. No API keys, works offline, 50-100 token budget.",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "mcp-change-risk-assessor": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "risk-assessment",
+    "code-analysis",
+    "ai-ide",
+    "claude-code",
+    "cursor",
+    "code-review",
+    "static-analysis",
+    "change-detection",
+    "risk-classification",
+    "autonomous",
+    "offline",
+    "no-api-key"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/mcp-change-risk-assessor.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/mcp-change-risk-assessor/issues"
+  },
+  "homepage": "https://github.com/yourusername/mcp-change-risk-assessor#readme",
+  "author": "Your Name",
+  "license": "MIT"
+}

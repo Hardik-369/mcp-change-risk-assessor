@@ -1,0 +1,10 @@
+# Don't publish these to npm
+node_modules/
+.git/
+.gitignore
+*.log
+.DS_Store
+
+# Keep these out of the package
+DEPLOYMENT.md
+mcp-config.json

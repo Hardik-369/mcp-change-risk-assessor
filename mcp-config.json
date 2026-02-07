@@ -1,0 +1,10 @@
+{
+    "mcpServers": {
+        "change-risk-assessor": {
+            "command": "node",
+            "args": [
+                "c:/Users/siddh/OneDrive/Desktop/mcpserver/index.js"
+            ]
+        }
+    }
+}
